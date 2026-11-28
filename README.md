@@ -29,7 +29,7 @@ An 18-module course I wrote to learn the whole AI field by building it: a langua
 
 ### [Stratos](https://github.com/LouisBensard/stratos-ios)
 
-A "Strava for pilots" iOS app with on-device ML, designed, built and shipped solo. [App Store](https://apps.apple.com/us/app/stratos/id6476514857).
+A "Strava for pilots" iOS app with on-device ML, designed, built and shipped solo.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/LouisBensard/stratos-ios/main/screenshots/gif1.gif" width="28%" alt="Stratos demo 1">
