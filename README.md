@@ -23,9 +23,9 @@ How AI models see themselves. Every Claude model still served gets the same ques
 
 ### [AI Glassbox](https://github.com/LouisBensard/ai-glassbox)
 
-An 18-module course I wrote to learn the whole AI field by building it: a language model from scratch, carried through pretraining, a fitted scaling law, post-training, serving, reasoning, evaluation and agents. [Why I built it](https://louisbensard.com/writing/building-ai-glassbox/).
+An 18-module course I wrote to learn the whole AI field by building it: a language model from scratch, carried through pretraining, a fitted scaling law, post-training, serving, reasoning, evaluation and agents. [Explore the course](https://louisbensard.com/ai-glassbox/). [Why I built it](https://louisbensard.com/writing/building-ai-glassbox/).
 
-<p align="center"><img src="assets/ai-glassbox-course-map.svg" width="85%" alt="AI Glassbox course map: 18 modules in six phases"></p>
+<p align="center"><a href="https://louisbensard.com/ai-glassbox/"><img src="assets/ai-glassbox-course-map.svg" width="85%" alt="AI Glassbox course map: 18 modules in six phases"></a></p>
 
 ### [Stratos](https://github.com/LouisBensard/stratos-ios)
 
