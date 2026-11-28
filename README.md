@@ -9,11 +9,32 @@ Co-founder & CTO at Sightline. I build AI that works in production.
 
 ## Selected projects
 
-- **[Watch It Think](https://github.com/LouisBensard/watch-it-think)**: open up a language model while it writes. Logit lens, attention, induction heads and activation steering on Qwen3 and GPT-2, with the models and hooks written from scratch in PyTorch. [Live demo](https://louisbensard--watch-it-think-web.us-east.modal.run).
-- **[AI Glassbox](https://github.com/LouisBensard/ai-glassbox)**: an 18-module course I wrote to learn the whole AI field by building it: a language model from scratch, carried through pretraining, a fitted scaling law, post-training, serving, reasoning, evaluation and agents.
-- **[Self-Portrait](https://github.com/LouisBensard/self-portrait)**: how AI models see themselves. Every Claude model still served gets the same questions about its inner life, its own abilities and its rivals, charted release by release. [Explore it](https://louisbensard.com/self-portrait/).
-- **[Stratos](https://github.com/LouisBensard/stratos-ios)**: a "Strava for pilots" iOS app with on-device ML, designed, built and shipped solo.
+### [Watch It Think](https://github.com/LouisBensard/watch-it-think)
 
-<p align="center"><img src="https://raw.githubusercontent.com/LouisBensard/watch-it-think/main/assets/demo.gif" width="80%" alt="Watch It Think: dragging the layer slider until Paris appears, running the induction test, and steering a sentence"></p>
+Open up a language model while it writes. Logit lens, attention, induction heads and activation steering on Qwen3 and GPT-2, with the models and hooks written from scratch in PyTorch. [Live demo](https://louisbensard--watch-it-think-web.us-east.modal.run).
+
+<p align="center"><img src="https://raw.githubusercontent.com/LouisBensard/watch-it-think/main/assets/demo.gif" width="85%" alt="Watch It Think: dragging the layer slider until Paris appears, running the induction test, and steering a sentence"></p>
+
+### [Self-Portrait](https://github.com/LouisBensard/self-portrait)
+
+How AI models see themselves. Every Claude model still served gets the same questions about its inner life, its own abilities and its rivals, charted release by release. [Explore it](https://louisbensard.com/self-portrait/).
+
+<p align="center"><img src="assets/self-portrait.gif" width="85%" alt="Self-Portrait: self-image over time, latest profile, body stats, vibes, risk appetite and self-knowledge charts"></p>
+
+### [AI Glassbox](https://github.com/LouisBensard/ai-glassbox)
+
+An 18-module course I wrote to learn the whole AI field by building it: a language model from scratch, carried through pretraining, a fitted scaling law, post-training, serving, reasoning, evaluation and agents. [Why I built it](https://louisbensard.com/writing/building-ai-glassbox/).
+
+<p align="center"><img src="assets/ai-glassbox-course-map.svg" width="85%" alt="AI Glassbox course map: 18 modules in six phases"></p>
+
+### [Stratos](https://github.com/LouisBensard/stratos-ios)
+
+A "Strava for pilots" iOS app with on-device ML, designed, built and shipped solo. [App Store](https://apps.apple.com/us/app/stratos/id6476514857).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LouisBensard/stratos-ios/main/screenshots/gif1.gif" width="28%" alt="Stratos demo 1">
+  <img src="https://raw.githubusercontent.com/LouisBensard/stratos-ios/main/screenshots/gif2.gif" width="28%" alt="Stratos demo 2">
+  <img src="https://raw.githubusercontent.com/LouisBensard/stratos-ios/main/screenshots/gif3.gif" width="28%" alt="Stratos demo 3">
+</p>
 
 [louisbensard.com](https://louisbensard.com) · [LinkedIn](https://www.linkedin.com/in/louis-bensard/)
