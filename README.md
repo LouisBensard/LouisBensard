@@ -21,6 +21,12 @@ How AI models see themselves. Every Claude model still served gets the same ques
 
 <p align="center"><img src="assets/self-portrait.gif" width="85%" alt="Self-Portrait: self-image over time, latest profile, body stats, vibes, risk appetite and self-knowledge charts"></p>
 
+### [Logbook Import](https://louisbensard.com/logbook-import/)
+
+An AI system that turns messy pilot-logbook exports into one clean logbook, run like a client engagement: scope, a test bed of 40 files with 13 traps, a pipeline of rules, Claude and an agent harness, and evals against today's manual process. On held-out files it never imported a wrong field, for $0.03 of model cost per import. [Explore the app](https://louisbensard.com/logbook-import/).
+
+<p align="center"><img src="assets/logbook-import.gif" width="85%" alt="Logbook Import: ten logbook files moving through the pipeline diagram, from the Claude mapper through validation, retry and the agent harness to import or the human queue"></p>
+
 ### [AI Glassbox](https://github.com/LouisBensard/ai-glassbox)
 
 An 18-module course I wrote to learn the whole AI field by building it: a language model from scratch, carried through pretraining, a fitted scaling law, post-training, serving, reasoning, evaluation and agents. [Explore the course](https://louisbensard.com/ai-glassbox/). [Why I built it](https://louisbensard.com/writing/building-ai-glassbox/).
