@@ -11,13 +11,13 @@ Co-founder & CTO at Sightline. I build AI that works in production.
 
 ### [Watch It Think](https://github.com/LouisBensard/watch-it-think)
 
-Open up a language model while it writes. Logit lens, attention, induction heads and activation steering on Qwen3 and GPT-2, with the models and hooks written from scratch in PyTorch. [Live demo](https://louisbensard--watch-it-think-web.us-east.modal.run).
+Open up a language model while it writes. Logit lens, attention, induction heads and activation steering on Qwen3 and GPT-2, with the models and hooks written from scratch in PyTorch. [Explore the app](https://louisbensard--watch-it-think-web.us-east.modal.run).
 
 <p align="center"><img src="https://raw.githubusercontent.com/LouisBensard/watch-it-think/main/assets/demo.gif" width="85%" alt="Watch It Think: dragging the layer slider until Paris appears, running the induction test, and steering a sentence"></p>
 
 ### [Self-Portrait](https://github.com/LouisBensard/self-portrait)
 
-How AI models see themselves. Every Claude model still served gets the same questions about its inner life, its own abilities and its rivals, charted release by release. [Explore it](https://louisbensard.com/self-portrait/).
+How AI models see themselves. Every Claude model still served gets the same questions about its inner life, its own abilities and its rivals, charted release by release. [Explore the app](https://louisbensard.com/self-portrait/).
 
 <p align="center"><img src="assets/self-portrait.gif" width="85%" alt="Self-Portrait: self-image over time, latest profile, body stats, vibes, risk appetite and self-knowledge charts"></p>
 
