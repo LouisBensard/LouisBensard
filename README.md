@@ -19,7 +19,7 @@ Open up a language model while it writes. Logit lens, attention, induction heads
 
 How AI models see themselves. Every Claude model still served gets the same questions about its inner life, its own abilities and its rivals, charted release by release. [Explore the app](https://louisbensard.com/self-portrait/).
 
-<p align="center"><img src="assets/self-portrait.gif" width="85%" alt="Self-Portrait: self-image scenarios over time with thinking off, on and both, the at-a-glance heatmap, spirit animals, self-knowledge and methods"></p>
+<p align="center"><img src="assets/self-portrait.gif" width="85%" alt="Self-Portrait: picking self-image scenarios in one chart, thinking off and on side by side, the at-a-glance heatmap, spirit animals, self-knowledge and methods"></p>
 
 ### [Logbook Import – Agentic AI in Production, 2026](https://louisbensard.com/logbook-import/)
 
